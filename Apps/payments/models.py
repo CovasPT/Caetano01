@@ -1,0 +1,1 @@
+# Payment (order, method, provider_payment_id, status).

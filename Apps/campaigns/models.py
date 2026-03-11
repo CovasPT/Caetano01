@@ -1,0 +1,1 @@
+#Campaign (status, draw_date, preço, total_tickets), Prize se quiseres separado.

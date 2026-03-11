@@ -1,0 +1,1 @@
+# se precisares de base abstracta (TimeStampedModel etc.).

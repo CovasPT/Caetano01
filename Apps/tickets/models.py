@@ -1,0 +1,1 @@
+#Ticket (campaign, number, user, is_paid, etc.).

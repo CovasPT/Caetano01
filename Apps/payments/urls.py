@@ -1,0 +1,1 @@
+#rotas PayPal (+ futuro PIX/€BR).
